@@ -35,20 +35,20 @@ $this->registerJs("if ($.fn.button && $.fn.button.noConflict) {
 
 <header>
     <?php
-    NavBar::begin([
+    /*NavBar::begin([
         'brandLabel' => Yii::$app->name,
         'brandUrl' => Yii::$app->homeUrl,
         'options' => [
             'class' => 'navbar navbar-expand-md navbar-dark bg-dark fixed-top',
         ],
-    ]);
+    ]);*/
     $menuItems = [
         ['label' => 'Home', 'url' => ['/site/index']],
     ];
     if (Yii::$app->user->isGuest) {
         $menuItems[] = ['label' => 'Login', 'url' => ['/site/login']];
     }     
-    echo Nav::widget([
+    /*echo Nav::widget([
         'options' => ['class' => 'navbar-nav me-auto mb-2 mb-md-0'],
         'items' => $menuItems,
     ]);
@@ -62,7 +62,7 @@ $this->registerJs("if ($.fn.button && $.fn.button.noConflict) {
             )
             . Html::endForm();
     }
-    NavBar::end();
+    NavBar::end();*/
     ?>
 </header>
 
