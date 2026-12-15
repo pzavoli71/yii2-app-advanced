@@ -22,8 +22,8 @@ $isGuest = Yii::$app->user->isGuest;
                 <?= Html::a('<i class="fas fa-sign-in-alt"></i>&nbsp; Accedi', Url::to(['/site/login']), ['class' => 'btn btn-light']) ?>
                 <?= Html::a('<i class="fas fa-user-plus"></i>&nbsp; Registrati', Url::to(['/site/signup']), ['class' => 'btn btn-ghost']) ?>
             <?php else: ?>
-                <?= Html::a('<i class="fas fa-bullseye"></i>&nbsp; Vai agli obiettivi', Url::to(['/busy/obiettivo/index']), ['class' => 'btn btn-light']) ?>
-                <?= Html::a('<i class="fas fa-question-circle"></i>&nbsp; Quiz', Url::to(['/patente/quiz/index']), ['class' => 'btn btn-ghost']) ?>
+                <!--?= Html::a('<i class="fas fa-bullseye"></i>&nbsp; Vai agli obiettivi', Url::to(['/busy/obiettivo/index']), ['class' => 'btn btn-light']) ?-->
+                <!--?= Html::a('<i class="fas fa-question-circle"></i>&nbsp; Quiz', Url::to(['/patente/quiz/index']), ['class' => 'btn btn-ghost']) ?-->
             <?php endif; ?>
         </div>
     </section>
