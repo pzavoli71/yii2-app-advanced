@@ -12,6 +12,15 @@ use yii\bootstrap5\NavBar;
 use common\components\NewNav;
 
 AppAsset::register($this);
+$this->registerJsFile(
+'@web/js/app.js',
+['depends' => [\yii\web\JqueryAsset::class, \yii\jui\JuiAsset::class]]
+);
+$this->registerJsFile(
+'@web/js/tabs.js',
+['depends' => [\yii\web\JqueryAsset::class, \yii\jui\JuiAsset::class]]
+);
+
 //Fix for closing icon (x) not showing up in dialog
 $this->registerJs("if ($.fn.button && $.fn.button.noConflict) {
                 var bootstrapButton = $.fn.button.noConflict(); 
@@ -28,6 +37,8 @@ $this->registerJs("if ($.fn.button && $.fn.button.noConflict) {
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <?php $this->registerCsrfMetaTags() ?>
     <title><?= Html::encode($this->title) ?></title>
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.3.1/css/all.css">    
+    
     <?php $this->head() ?>
 </head>
 <body class="d-flex flex-column h-100">
