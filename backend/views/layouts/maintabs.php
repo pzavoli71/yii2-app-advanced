@@ -62,7 +62,7 @@ $this->registerMetaTag(['name' => 'theme-color', 'content' => '#ffffff']);
 	);?>
     
     <?php $this->registerJs(
-    "addToHomescreen(); Tabs.addTab(null, 'Home','Pagina Home','index.php?r=site/home'); return false;",
+    "addToHomescreen(); Tabs.addTab(null, 'Home','Pagina Home','/admin/index.php?r=site/home'); return false;",
     View::POS_READY,
     'resize-page-script'
     );?>    
