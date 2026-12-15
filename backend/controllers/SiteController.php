@@ -68,6 +68,17 @@ class SiteController extends Controller
     }
 
     /**
+     * Displays homepage.
+     *
+     * @return string
+     */
+    public function actionHome()
+    {
+        $this->layout = "main";
+        return $this->render('home');
+    }
+    
+    /**
      * Login action.
      *
      * @return string|Response
