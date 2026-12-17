@@ -370,7 +370,7 @@ function AppGlob() {
                     window.formids = 0;
             }
             window.formids++;
-            if ( windowparam === null || windowparam === 'undefined' || windowparam === '') {
+            if ( windowparam === null || windowparam === undefined || windowparam === 'undefined' || windowparam === '') {
                 windowparam = {};
             }
             var width = 500;
@@ -380,7 +380,9 @@ function AppGlob() {
             s += "<iframe class='frame-form'></iframe>";
             s += "</div>";
             // Cerco tab-container
-            $container = Tabs.findContainer(obj);
+            $container = null;
+            if ( typeof Tabs !== 'undefined')
+                $container = Tabs.findContainer(obj);
             if ($container === null)
                     $('body').append(s);
             else
